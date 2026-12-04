@@ -1,0 +1,97 @@
+#include <iostream>
+using namespace std;
+
+class Individual {
+public:
+    string name;
+    int age;
+    string contact;
+
+    void getIndividual() {
+        cout << "Enter Name: ";
+        cin >> name;
+        cout << "Enter Age: ";
+        cin >> age;
+        cout << "Enter Contact: ";
+        cin >> contact;
+    }
+};
+
+class Student : public Individual {
+public:
+    int rollNo;
+    string branch;
+
+    void getStudent() {
+        cout << "Enter Roll Number: ";
+        cin >> rollNo;
+        cout << "Enter Branch: ";
+        cin >> branch;
+    }
+
+    void display() {
+        cout << "\nStudent Details\n";
+        cout << "Name: " << name << endl;
+        cout << "Age: " << age << endl;
+        cout << "Contact: " << contact << endl;
+        cout << "Roll Number: " << rollNo << endl;
+        cout << "Branch: " << branch << endl;
+    }
+};
+
+int main() {
+    Student s;
+    s.getIndividual();
+    s.getStudent();
+    s.display();
+    return 0;
+}
+output
+#include <iostream>
+using namespace std;
+
+class Individual {
+public:
+    string name;
+    int age;
+    string contact;
+
+    void getIndividual() {
+        cout << "Enter Name: ";
+        cin >> name;
+        cout << "Enter Age: ";
+        cin >> age;
+        cout << "Enter Contact: ";
+        cin >> contact;
+    }
+};
+
+class Student : public Individual {
+public:
+    int rollNo;
+    string branch;
+
+    void getStudent() {
+        cout << "Enter Roll Number: ";
+        cin >> rollNo;
+        cout << "Enter Branch: ";
+        cin >> branch;
+    }
+
+    void display() {
+        cout << "\nStudent Details\n";
+        cout << "Name: " << name << endl;
+        cout << "Age: " << age << endl;
+        cout << "Contact: " << contact << endl;
+        cout << "Roll Number: " << rollNo << endl;
+        cout << "Branch: " << branch << endl;
+    }
+};
+
+int main() {
+    Student s;
+    s.getIndividual();
+    s.getStudent();
+    s.display();
+    return 0;
+}
