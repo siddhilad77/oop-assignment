@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+template <class T>
+T largest(T a, T b) {
+    if (a > b)
+        return a;
+    else
+        return b;
+}
+
+int main() {
+    cout << "Largest Integer: "
+         << largest(10, 20) << endl;
+
+    cout << "Largest Float: "
+         << largest(5.5, 2.5) << endl;
+
+    cout << "Largest Double: "
+         << largest(12.45, 15.67) << endl;
+
+    return 0;
+}
