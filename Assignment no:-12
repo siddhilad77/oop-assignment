@@ -1,0 +1,39 @@
+#include <iostream>
+using namespace std;
+
+template <class T>
+class Data {
+    T value;
+
+public:
+    void getData() {
+        cout << "Enter Value: ";
+        cin >> value;
+    }
+
+    void display() {
+        cout << "Stored Value: " << value << endl;
+    }
+};
+
+int main() {
+    Data<int> d1;
+
+    cout << "Enter Integer Value\n";
+    d1.getData();
+    d1.display();
+
+    Data<float> d2;
+
+    cout << "\nEnter Float Value\n";
+    d2.getData();
+    d2.display();
+
+    Data<string> d3;
+
+    cout << "\nEnter String Value\n";
+    d3.getData();
+    d3.display();
+
+    return 0;
+}
