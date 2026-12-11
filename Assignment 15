@@ -1,0 +1,66 @@
+15. File Management Using Different File Modes
+
+
+#include <iostream>
+#include <fstream>
+using namespace std;
+
+int main()
+{
+    int choice;
+    string data;
+
+    cout << "1. Create File\n";
+    cout << "2. Update File\n";
+    cout << "3. Read File\n";
+
+    cout << "Enter your choice: ";
+    cin >> choice;
+
+    if (choice == 1)
+    {
+        ofstream fout("data.txt", ios::out);
+
+        cout << "Enter data: ";
+        cin >> data;
+
+        fout << data;
+        fout.close();
+
+        cout << "File Created Successfully!";
+    }
+
+    else if (choice == 2)
+    {
+        ofstream fout("data.txt", ios::app);
+
+        cout << "Enter data to add: ";
+        cin >> data;
+
+        fout << endl << data;
+        fout.close();
+
+        cout << "File Updated Successfully!";
+    }
+
+    else if (choice == 3)
+    {
+        ifstream fin("data.txt");
+
+        cout << "\nFile Contents:\n";
+
+        while (getline(fin, data))
+        {
+            cout << data << endl;
+        }
+
+        fin.close();
+    }
+
+    else
+    {
+        cout << "Invalid Choice!";
+    }
+
+    return 0;
+}
