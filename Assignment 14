@@ -1,0 +1,42 @@
+14. Employee Record Management Using File Handling
+
+
+#include <iostream>
+#include <fstream>
+using namespace std;
+
+int main()
+{
+    int id;
+    string name;
+    float salary;
+
+    ofstream fout("employee.txt", ios::app);
+
+    cout << "Enter Employee ID: ";
+    cin >> id;
+
+    cout << "Enter Employee Name: ";
+    cin >> name;
+
+    cout << "Enter Salary: ";
+    cin >> salary;
+
+    fout << id << " " << name << " " << salary << endl;
+    fout.close();
+
+    cout << "\nEmployee Details Saved!\n";
+
+    ifstream fin("employee.txt");
+
+    cout << "\nEmployee Records:\n";
+
+    while (fin >> id >> name >> salary)
+    {
+        cout << id << " " << name << " " << salary << endl;
+    }
+
+    fin.close();
+
+    return 0;
+}
